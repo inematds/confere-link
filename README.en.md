@@ -39,6 +39,22 @@ Respond in English.
 - It doesn’t check a list of scam sites or open the link.
 - The list of lookalike letters is short. It covers the most commonly used Cyrillic and Greek lookalikes. The kit always warns you when alphabets are mixed.
 
+## What’s in the kit
+
+This kit helps you find out, before you click, whether a link someone sent you contains a look-alike letter from another alphabet. Here’s what you get:
+
+**What’s in the kit**
+
+- **[Address checker](confere_link.py)**: shows the look-alike letter and how the computer reads the address, then gives you one of three results in Portuguese (SUSPEITO, Atenção, or OK) without opening the link.
+- **[The same check for your system](confere_link.py)**: tells your sign-up form whether an address is suspicious and why, so the form can reject it. You or your AI can connect the check to your form.
+- **[Family checklist (in Portuguese)](CHECKLIST.md)**: gives your family three steps to avoid the scam and explains what to do with each result from the checker.
+- **[Ready-to-use prompt for your AI](README.en.md)**: asks Claude Code or Codex to explain the kit, get your permission to download and test it, and check the addresses you paste.
+
+**Also included**
+
+- **[Playbook for building from scratch (in Portuguese)](PLAYBOOK.md)**: shows you how to rebuild the checker starting with an empty folder, with AI prompts and an example sign-up form that rejects suspicious addresses.
+- **[Checker tests](tests/test_confere_link.py)**: checks that the checker gives the right result in eight cases, including a Russian letter, a Portuguese accent mark, and a blank address.
+
 ---
 
 ## Technical installation

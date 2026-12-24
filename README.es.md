@@ -39,6 +39,22 @@ Responde en español.
 - No consulta listas de sitios fraudulentos ni abre el enlace.
 - La lista de letras parecidas es corta. Incluye las más usadas de los alfabetos cirílico y griego. El kit siempre te avisa si hay una mezcla de alfabetos.
 
+## Qué incluye el kit
+
+Este kit te ayuda a saber, antes de hacer clic, si una dirección que recibiste por mensaje esconde una letra de otro alfabeto que se hace pasar por una letra común. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Verificador de direcciones](confere_link.py)**: muestra la letra falsa y la dirección tal como la ve la computadora. Responde en portugués con SUSPEITO, Atenção u OK, sin abrir el enlace.
+- **[Verificación para tu sistema](confere_link.py)**: le indica a tu formulario de registro si la dirección es sospechosa y por qué, para que pueda rechazarla. Tú o tu IA pueden conectar el verificador al formulario.
+- **[Lista de verificación para la familia (en portugués)](CHECKLIST.md)**: te enseña tres pasos para evitar la estafa y te explica qué hacer con cada respuesta del verificador.
+- **[Instrucción lista para tu IA](README.es.md)**: le pide a Claude Code o a Codex que te explique el kit, que lo descargue y lo pruebe con tu permiso y que compruebe las direcciones que pegues.
+
+**Qué más incluye**
+
+- **[Guía para construir el verificador desde cero (en portugués)](PLAYBOOK.md)**: te muestra cómo crear el verificador a partir de una carpeta vacía, con instrucciones para tu IA y un ejemplo de formulario de registro que rechaza direcciones sospechosas.
+- **[Pruebas del verificador](tests/test_confere_link.py)**: comprueba que el verificador responda correctamente en 8 casos, como una letra rusa, un acento en portugués y un campo de dirección vacío.
+
 ---
 
 ## Instalación técnica

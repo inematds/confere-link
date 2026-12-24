@@ -38,6 +38,22 @@ Leia o repositório https://github.com/inematds/confere-link (o README, o CHECKL
 - Não consulta lista de sites de golpe e não abre o link.
 - A lista de letras parecidas é curta (as mais usadas do cirílico e do grego). A mistura de alfabetos ele avisa sempre.
 
+## O que vem no kit
+
+Este kit serve para você descobrir, antes de clicar, se um endereço que chegou por mensagem esconde letra de outro alfabeto imitando uma letra comum. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Verificador de endereços](confere_link.py)**: mostra a letra impostora e o endereço como o computador lê; responde em português: SUSPEITO, Atenção ou OK, sem abrir o link.
+- **[Checagem para o seu sistema](confere_link.py)**: avisa ao seu cadastro se o endereço é suspeito e por quê, para ele poder recusar. Você ou a sua IA faz a ligação.
+- **[Checklist para a família](CHECKLIST.md)**: ensina três passos para não cair no golpe e explica o que fazer com cada resposta do verificador.
+- **[Pedido pronto para a sua IA](README.md)**: pede ao Claude Code ou ao Codex que explique o kit, baixe e teste com o seu sim, e confira os endereços que você colar.
+
+**O que vem junto**
+
+- **[Playbook para construir do zero](PLAYBOOK.md)**: mostra como refazer o verificador desde a pasta vazia, com pedidos para a IA e um exemplo de cadastro que recusa.
+- **[Testes do verificador](tests/test_confere_link.py)**: confere em 8 casos se o verificador responde certo, como letra russa, acento do português e endereço vazio.
+
 ---
 
 ## Instalação técnica
