@@ -38,6 +38,13 @@ Leia o repositório https://github.com/inematds/confere-link (o README, o CHECKL
 - Não consulta lista de sites de golpe e não abre o link.
 - A lista de letras parecidas é curta (as mais usadas do cirílico e do grego). A mistura de alfabetos ele avisa sempre.
 
+## Quanto custa
+
+O guia e o kit são grátis. Conferir um link no navegador ou no seu computador não custa nada e não usa IA. Só o jeito com ajuda da IA pede uma assinatura do Claude ou do ChatGPT: confira o preço no site oficial. O kit não usa serviço cobrado por uso.
+
+- **🧠 IA:** Opcional. O Claude Code ou o Codex explica o kit, baixa, testa e comenta cada resposta. Isso gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** O verificador roda no navegador ou no computador com Python, sem abrir o link e sem gastar IA. Os testes também rodam no computador.
+
 ## O que vem no kit
 
 Este kit serve para você descobrir, antes de clicar, se um endereço que chegou por mensagem esconde letra de outro alfabeto imitando uma letra comum. Para isso, você recebe:

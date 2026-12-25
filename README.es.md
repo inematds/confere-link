@@ -39,6 +39,13 @@ Responde en español.
 - No consulta listas de sitios fraudulentos ni abre el enlace.
 - La lista de letras parecidas es corta. Incluye las más usadas de los alfabetos cirílico y griego. El kit siempre te avisa si hay una mezcla de alfabetos.
 
+## Cuánto cuesta
+
+La guía y el kit son gratis. Comprobar un enlace en el navegador o en tu computadora no cuesta nada y no usa IA. Solo la opción con ayuda de la IA requiere una suscripción a Claude o a ChatGPT: consulta el precio en el sitio oficial. El kit no usa servicios que se cobran por uso.
+
+- **🧠 IA:** Opcional. Claude Code o Codex explica el kit, lo descarga, lo prueba y comenta cada respuesta. Esto consume el límite de tu plan.
+- **⚙️ Programa, sin IA:** El verificador se ejecuta en el navegador o en la computadora con Python, sin abrir el enlace y sin gastar IA. Las pruebas también se ejecutan en la computadora.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a saber, antes de hacer clic, si una dirección que recibiste por mensaje esconde una letra de otro alfabeto que se hace pasar por una letra común. Para eso, recibes lo siguiente:

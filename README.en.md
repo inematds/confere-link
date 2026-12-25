@@ -39,6 +39,13 @@ Respond in English.
 - It doesn’t check a list of scam sites or open the link.
 - The list of lookalike letters is short. It covers the most commonly used Cyrillic and Greek lookalikes. The kit always warns you when alphabets are mixed.
 
+## How much it costs
+
+The guide and the kit are free. Checking a link in your browser or on your computer costs nothing and uses no AI. Only the AI-assisted option requires a Claude or ChatGPT subscription: check the price on the official site. The kit does not use any pay-per-use service.
+
+- **🧠 AI:** Optional. Claude Code or Codex explains the kit, downloads it, tests it, and comments on each result. This uses your plan's limit.
+- **⚙️ Software, no AI:** The checker runs in your browser or on your computer with Python, without opening the link and without using AI. The tests also run on your computer.
+
 ## What’s in the kit
 
 This kit helps you find out, before you click, whether a link someone sent you contains a look-alike letter from another alphabet. Here’s what you get:
